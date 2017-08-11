@@ -14,3 +14,4 @@
 2. Asymmetric key
 3. Hash
 4. asp.net auth
+5. Http Authorization header(Auth schemas)
