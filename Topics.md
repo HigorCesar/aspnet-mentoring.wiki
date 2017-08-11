@@ -8,3 +8,9 @@
 ##### Logging
 1. ILogger, ILoggerFactory, LogLevel, Logging packages
 * Dependency injection
+
+### Session 18/08
+1. Shared key security
+2. Asymmetric key
+3. Hash
+4. asp.net auth
