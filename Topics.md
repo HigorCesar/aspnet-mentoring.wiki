@@ -15,3 +15,6 @@
 3. Hash
 4. asp.net auth
 5. Http Authorization header(Auth schemas)
+
+### Session 25/08
+1. Authorization
