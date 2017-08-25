@@ -18,3 +18,4 @@
 
 ### Session 25/08
 1. Authorization
+[Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authorization)
